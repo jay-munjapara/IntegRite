@@ -1,0 +1,17 @@
+# Java / Maven
+target/
+*.log
+
+# IntelliJ / VSCode
+.idea/
+*.iml
+.vscode/
+
+# Mac
+.DS_Store
+
+# Env
+.env
+
+# Node (if you add later)
+node_modules/
