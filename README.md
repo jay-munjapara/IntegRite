@@ -1,4 +1,4 @@
-# IntegRite — Integration Platform (MuleSoft + Spring Boot + Kafka)
+# IntegRite — Integration Platform
 
 IntegRite is a cloud-native integration platform that orchestrates REST APIs using MuleSoft and Spring Boot microservices, integrates Kafka-based workflows, and persists data in PostgreSQL (AWS RDS-ready). The project includes automated testing, basic monitoring, and deployment-ready configuration.
 
